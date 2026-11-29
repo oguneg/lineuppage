@@ -72,10 +72,9 @@ async function resolvePhotos(clubs) {
 }
 
 export async function fetchLineup() {
-  // The site's page caches (Cloudflare + Kinsta) keep copies for up to 8 h, and each Cloudflare
-  // location has its own — so the plain URL can return a lineup from hours ago, different per
-  // location. A unique query string makes the site build the page from its current data.
-  const r = await fetch(`${LINEUP_URL}?fresh=${Date.now()}`, { headers: { 'User-Agent': UA } });
+  // Use the public page exactly as visitors get it. Bypassing the site's cache (a unique query
+  // string) renders from a live view that shows comedians who aren't actually booked.
+  const r = await fetch(LINEUP_URL, { headers: { 'User-Agent': UA } });
   if (!r.ok) throw new Error(`standupsverige.se answered ${r.status}`);
   const { document } = parseHTML(await r.text());
   const clubs = parseLineup(document);
