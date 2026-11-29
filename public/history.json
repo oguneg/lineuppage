@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-11-29T16:54:48.300Z",
+ "updatedAt": "2026-11-29T16:58:57.587Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -2936,14 +2936,9 @@
    "title": "BIG BEN STAND UP VARJE DAG 20.00!",
    "performers": [
     {
-     "slug": "damani-damani",
-     "name": "Damani Damani",
+     "slug": "ebba-rosencrantz-2",
+     "name": "Ebba Rosencrantz",
      "role": "Konferencier"
-    },
-    {
-     "slug": "hjalmar-wide",
-     "name": "Hjalmar Wide",
-     "role": "Komiker"
     },
     {
      "slug": "florian-tirnovan",
@@ -2963,11 +2958,6 @@
     {
      "slug": "amr-elhossiny",
      "name": "Amr Elhossiny",
-     "role": "Komiker"
-    },
-    {
-     "slug": "danielsanchez",
-     "name": "Daniel Sanchez",
      "role": "Komiker"
     },
     {
@@ -3026,26 +3016,6 @@
     {
      "slug": "leon-jamtin",
      "name": "Leon Jämtin",
-     "role": "Komiker"
-    },
-    {
-     "slug": "stella-aman",
-     "name": "Stella Aman",
-     "role": "Komiker"
-    },
-    {
-     "slug": "malkolm-kallin",
-     "name": "Malkolm Kallin",
-     "role": "Komiker"
-    },
-    {
-     "slug": "harald-grundtman",
-     "name": "Harald Grundtman",
-     "role": "Komiker"
-    },
-    {
-     "slug": "axel-tidelius-2",
-     "name": "Axel Tidelius",
      "role": "Komiker"
     },
     {
@@ -4807,11 +4777,11 @@
    "title": "BIG BEN STAND UP LÖRDAGS-KLUBBEN!",
    "performers": []
   },
-  "bigben|2027-02-28|20:00|BIG BEN STAND UP SÖNDAGS-BIKTEN!": {
+  "bigben|2027-02-28|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
    "club": "bigben",
    "date": "2027-02-28",
    "time": "20:00",
-   "title": "BIG BEN STAND UP SÖNDAGS-BIKTEN!",
+   "title": "BIG BEN STAND UP VARJE DAG 20.00!",
    "performers": []
   },
   "bigben|2027-03-02|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
