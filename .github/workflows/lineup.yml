@@ -38,21 +38,35 @@ jobs:
           cache: npm
       - run: npm ci
       - run: node scripts/fetch-lineup.mjs
-      # Remember every show so the stats page can count appearances after shows leave the site
+      # Remember every show so the stats page can count appearances after shows leave the site.
+      # Several runs can be queued (Refresh + the page's auto-refresh); each one starts from the
+      # latest main so it never conflicts with history another run just saved, and retries if
+      # something lands in between.
       - name: Update show history
         run: |
-          node scripts/update-history.mjs
-          git add public/history.json
-          git diff --cached --quiet && exit 0
           git config user.name "github-actions[bot]"
           git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
-          git commit -q -m "Show history"
-          # a handle save may have landed meanwhile
-          git pull -q --rebase origin main
-          git push -q
+          for attempt in 1 2 3; do
+            git fetch -q origin main && git reset -q --hard origin/main
+            node scripts/update-history.mjs
+            git add public/history.json
+            git diff --cached --quiet && exit 0
+            git commit -q -m "Show history"
+            git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          exit 1
       - uses: actions/configure-pages@v6
       - uses: actions/upload-pages-artifact@v5
         with:
           path: public
+      # GitHub sometimes can't find the just-uploaded bundle yet ("No artifacts named
+      # github-pages"); a second try a little later goes through
       - id: deployment
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+      - if: steps.deployment.outcome == 'failure'
+        run: sleep 30
+      - id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v5
