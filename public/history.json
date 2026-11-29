@@ -2545,11 +2545,6 @@
    "title": "BIG BEN STAND UP RISING STARS!",
    "performers": [
     {
-     "slug": "damani-damani",
-     "name": "Damani Damani",
-     "role": "Konferencier"
-    },
-    {
      "slug": "lisa-wermelin",
      "name": "Lisa Wermelin",
      "role": "Komiker"
@@ -2570,13 +2565,18 @@
      "role": "Komiker"
     },
     {
-     "slug": "johannes-hakala",
-     "name": "Johannes Hakala",
-     "role": "Komiker"
-    },
-    {
      "slug": "torbjorn-nomell",
      "name": "Torbjörn Nomell",
+     "role": "Rising Star"
+    },
+    {
+     "slug": "sofia-larsson",
+     "name": "Sofia Larsson",
+     "role": "Rising Star"
+    },
+    {
+     "slug": "emil-cardell",
+     "name": "Emil Cardell",
      "role": "Rising Star"
     },
     {
