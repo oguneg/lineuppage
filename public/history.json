@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-11-30T13:30:52.671Z",
+ "updatedAt": "2026-11-30T21:11:20.946Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -3357,6 +3357,11 @@
      "role": "Komiker"
     },
     {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
+    },
+    {
      "slug": "brennan-dilts-2",
      "name": "Brennan Dilts",
      "role": "English Comedian"
@@ -3397,11 +3402,6 @@
      "role": "Komiker"
     },
     {
-     "slug": "florian-tirnovan",
-     "name": "Florian Tirnovan",
-     "role": "Komiker"
-    },
-    {
      "slug": "christian-bustos",
      "name": "Christian Bustos",
      "role": "Komiker"
@@ -3415,6 +3415,16 @@
      "slug": "peter-nitschke",
      "name": "Peter Nitschke",
      "role": "Komiker"
+    },
+    {
+     "slug": "harald-grundtman",
+     "name": "Harald Grundtman",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
     }
    ]
   },
