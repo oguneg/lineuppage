@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-11-30T21:11:20.946Z",
+ "updatedAt": "2026-11-30T22:23:23.915Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -3102,6 +3102,11 @@
      "role": "Komiker"
     },
     {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
+    },
+    {
      "slug": "razvan-ionescu",
      "name": "Razvan Ionescu",
      "role": "Rising Star"
@@ -3175,6 +3180,11 @@
     {
      "slug": "philipbergstrom55",
      "name": "Philip Bergström",
+     "role": "Komiker"
+    },
+    {
+     "slug": "theo-azcarate-odhag",
+     "name": "Theo Azcárate Odhag",
      "role": "Komiker"
     },
     {
@@ -3282,6 +3292,16 @@
      "slug": "andreas-atia",
      "name": "Andreas Atia",
      "role": "Komiker"
+    },
+    {
+     "slug": "danielsanchez",
+     "name": "Daniel Sanchez",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
     },
     {
      "slug": "scary-jerry",
@@ -4000,6 +4020,11 @@
      "role": "Konferencier"
     },
     {
+     "slug": "florian-tirnovan",
+     "name": "Florian Tirnovan",
+     "role": "Komiker"
+    },
+    {
      "slug": "christian-bustos",
      "name": "Christian Bustos",
      "role": "Komiker"
@@ -4015,6 +4040,11 @@
      "role": "Komiker"
     },
     {
+     "slug": "harald-grundtman",
+     "name": "Harald Grundtman",
+     "role": "Komiker"
+    },
+    {
      "slug": "vendela-gold",
      "name": "Vendela Gold",
      "role": "Komiker"
@@ -4023,6 +4053,16 @@
      "slug": "ruben-lenninger",
      "name": "Ruben Lenninger",
      "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
+    },
+    {
+     "slug": "darius-carcea",
+     "name": "Darius Carcea",
+     "role": "English Comedian"
     }
    ]
   },
@@ -4374,6 +4414,21 @@
      "slug": "marcus-palm",
      "name": "Marcus Palm",
      "role": "Konferencier"
+    },
+    {
+     "slug": "nalle-ahlgren",
+     "name": "Nalle Ahlgren",
+     "role": "Komiker"
+    },
+    {
+     "slug": "mahnoush-nayab",
+     "name": "Mahnoush Nayab",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
     }
    ]
   },
@@ -4456,6 +4511,36 @@
      "slug": "marcus-palm",
      "name": "Marcus Palm",
      "role": "Konferencier"
+    },
+    {
+     "slug": "nalle-ahlgren",
+     "name": "Nalle Ahlgren",
+     "role": "Komiker"
+    },
+    {
+     "slug": "foey-foey",
+     "name": "foey foey",
+     "role": "Komiker"
+    },
+    {
+     "slug": "joakim-thorn",
+     "name": "Joakim Thörn",
+     "role": "Komiker"
+    },
+    {
+     "slug": "ruben-lenninger",
+     "name": "Ruben Lenninger",
+     "role": "Komiker"
+    },
+    {
+     "slug": "mahnoush-nayab",
+     "name": "Mahnoush Nayab",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
     }
    ]
   },
@@ -4843,6 +4928,13 @@
    "date": "2027-02-28",
    "time": "20:00",
    "title": "BIG BEN STAND UP SÖNDAGS-BIKTEN!",
+   "performers": []
+  },
+  "bigben|2027-03-01|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
+   "club": "bigben",
+   "date": "2027-03-01",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP MÅNDAGS-SKRATTET!",
    "performers": []
   },
   "bigben|2027-03-02|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
