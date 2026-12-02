@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-01T16:18:04.092Z",
+ "updatedAt": "2026-12-02T05:40:28.327Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -3155,6 +3155,11 @@
      "role": "Komiker"
     },
     {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Komiker"
+    },
+    {
      "slug": "stella-aman",
      "name": "Stella Aman",
      "role": "Komiker"
@@ -3210,6 +3215,11 @@
     {
      "slug": "pontus-sagvold",
      "name": "Pontus Sagvold",
+     "role": "Komiker"
+    },
+    {
+     "slug": "danay-kidane",
+     "name": "danay kidane",
      "role": "Komiker"
     }
    ]
