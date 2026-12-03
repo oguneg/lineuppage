@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-02T06:47:58.803Z",
+ "updatedAt": "2026-12-03T10:06:04.331Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -3241,6 +3241,11 @@
      "role": "Komiker"
     },
     {
+     "slug": "pontus-larsson",
+     "name": "Pontus Larsson",
+     "role": "Komiker"
+    },
+    {
      "slug": "saman-muradi",
      "name": "Saman Muradi",
      "role": "Komiker"
@@ -3723,6 +3728,13 @@
     }
    ]
   },
+  "comedynation|2026-12-11|19:00|Indian Stockholmer NaanStop English Standup Comedy": {
+   "club": "comedynation",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "title": "Indian Stockholmer NaanStop English Standup Comedy",
+   "performers": []
+  },
   "bigben|2026-12-11|20:00|BIG BEN STAND UP FREDAGS-FEELING!": {
    "club": "bigben",
    "date": "2026-12-11",
@@ -3814,6 +3826,11 @@
      "slug": "anders-back",
      "name": "Anders Back",
      "role": "Komiker"
+    },
+    {
+     "slug": "ami-hallberg-pauli",
+     "name": "Ami Hallberg Pauli",
+     "role": "Support"
     }
    ]
   },
@@ -3900,6 +3917,11 @@
      "slug": "ruben-lenninger",
      "name": "Ruben Lenninger",
      "role": "Komiker"
+    },
+    {
+     "slug": "ami-hallberg-pauli",
+     "name": "Ami Hallberg Pauli",
+     "role": "Support"
     }
    ]
   },
@@ -4225,6 +4247,21 @@
      "slug": "amr-elhossiny",
      "name": "Amr Elhossiny",
      "role": "Komiker"
+    },
+    {
+     "slug": "sebastian-frilund",
+     "name": "Sebastian Frilund",
+     "role": "Komiker"
+    },
+    {
+     "slug": "yunchen-sun",
+     "name": "Yunchen Sun",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
     }
    ]
   },
@@ -4248,6 +4285,26 @@
      "slug": "foey-foey",
      "name": "foey foey",
      "role": "Komiker"
+    },
+    {
+     "slug": "atharva-hingne",
+     "name": "Atharva Hingne",
+     "role": "Komiker"
+    },
+    {
+     "slug": "yunchen-sun",
+     "name": "Yunchen Sun",
+     "role": "Komiker"
+    },
+    {
+     "slug": "kerim-hrustanovic",
+     "name": "Kerim Hrustanovic",
+     "role": "Komiker"
+    },
+    {
+     "slug": "dr-zero",
+     "name": "Dr. Zero",
+     "role": "English Comedian"
     }
    ]
   },
@@ -4390,6 +4447,11 @@
    "title": "BIG BEN STAND UP INTERNATIONAL NIGHT!!",
    "performers": [
     {
+     "slug": "dr-zero",
+     "name": "Dr. Zero",
+     "role": "Konferencier"
+    },
+    {
      "slug": "joakim-thorn",
      "name": "Joakim Thörn",
      "role": "Komiker"
@@ -4402,6 +4464,11 @@
     {
      "slug": "amr-elhossiny",
      "name": "Amr Elhossiny",
+     "role": "Komiker"
+    },
+    {
+     "slug": "yunchen-sun",
+     "name": "Yunchen Sun",
      "role": "Komiker"
     },
     {
@@ -4420,6 +4487,21 @@
     {
      "slug": "nalle-ahlgren",
      "name": "Nalle Ahlgren",
+     "role": "Komiker"
+    },
+    {
+     "slug": "markus-bjork",
+     "name": "Markus Björk",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Komiker"
+    },
+    {
+     "slug": "yunchen-sun",
+     "name": "Yunchen Sun",
      "role": "Komiker"
     }
    ]
@@ -4682,21 +4764,54 @@
    "date": "2027-01-21",
    "time": "20:00",
    "title": "BIG BEN STAND UP INTERNATIONAL NIGHT!!",
-   "performers": []
+   "performers": [
+    {
+     "slug": "brennan-dilts-2",
+     "name": "Brennan Dilts",
+     "role": "Konferencier"
+    },
+    {
+     "slug": "scary-jerry",
+     "name": "Scary Jerry",
+     "role": "Rising Star"
+    }
+   ]
   },
   "bigben|2027-01-22|20:00|BIG BEN STAND UP FREDAGS-FEELING!": {
    "club": "bigben",
    "date": "2027-01-22",
    "time": "20:00",
    "title": "BIG BEN STAND UP FREDAGS-FEELING!",
-   "performers": []
+   "performers": [
+    {
+     "slug": "yunchen-sun",
+     "name": "Yunchen Sun",
+     "role": "Komiker"
+    }
+   ]
   },
   "bigben|2027-01-23|20:00|BIG BEN STAND UP LÖRDAGS-KLUBBEN!": {
    "club": "bigben",
    "date": "2027-01-23",
    "time": "20:00",
    "title": "BIG BEN STAND UP LÖRDAGS-KLUBBEN!",
-   "performers": []
+   "performers": [
+    {
+     "slug": "ruben-lenninger",
+     "name": "Ruben Lenninger",
+     "role": "Komiker"
+    },
+    {
+     "slug": "sanna-mac-donald",
+     "name": "Sanna Mac Donald",
+     "role": "Komiker"
+    },
+    {
+     "slug": "tammy-holm",
+     "name": "Tammy Holm",
+     "role": "Komiker"
+    }
+   ]
   },
   "bigben|2027-01-24|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
    "club": "bigben",
@@ -4717,7 +4832,13 @@
    "date": "2027-01-26",
    "time": "20:00",
    "title": "BIG BEN STAND UP RISING STARS!",
-   "performers": []
+   "performers": [
+    {
+     "slug": "torbjorn-nomell",
+     "name": "Torbjörn Nomell",
+     "role": "Komiker"
+    }
+   ]
   },
   "bigben|2027-01-27|20:00|BIG BEN STAND UP ONSDAGS-PARTY!": {
    "club": "bigben",
@@ -4731,7 +4852,13 @@
    "date": "2027-01-28",
    "time": "20:00",
    "title": "BIG BEN STAND UP INTERNATIONAL NIGHT!!",
-   "performers": []
+   "performers": [
+    {
+     "slug": "brennan-dilts-2",
+     "name": "Brennan Dilts",
+     "role": "Konferencier"
+    }
+   ]
   },
   "bigben|2027-01-29|20:00|BIG BEN STAND UP FREDAGS-FEELING!": {
    "club": "bigben",
@@ -4745,14 +4872,36 @@
    "date": "2027-01-30",
    "time": "20:00",
    "title": "BIG BEN STAND UP LÖRDAGS-KLUBBEN!",
-   "performers": []
+   "performers": [
+    {
+     "slug": "mahnoush-nayab",
+     "name": "Mahnoush Nayab",
+     "role": "Komiker"
+    },
+    {
+     "slug": "hjalmar-wide",
+     "name": "Hjalmar Wide",
+     "role": "Komiker"
+    }
+   ]
   },
   "bigben|2027-01-31|20:00|BIG BEN STAND UP SÖNDAGS-BIKTEN!": {
    "club": "bigben",
    "date": "2027-01-31",
    "time": "20:00",
    "title": "BIG BEN STAND UP SÖNDAGS-BIKTEN!",
-   "performers": []
+   "performers": [
+    {
+     "slug": "hjalmar-wide",
+     "name": "Hjalmar Wide",
+     "role": "Komiker"
+    },
+    {
+     "slug": "torbjorn-nomell",
+     "name": "Torbjörn Nomell",
+     "role": "Komiker"
+    }
+   ]
   },
   "bigben|2027-02-01|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
