@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-03T11:21:47.046Z",
+ "updatedAt": "2026-12-04T16:51:01.565Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -3627,6 +3627,16 @@
      "slug": "jonas-oldinger",
      "name": "Jonas Oldinger",
      "role": "Komiker"
+    },
+    {
+     "slug": "saga-nord",
+     "name": "Saga Nord",
+     "role": "Komiker"
+    },
+    {
+     "slug": "scary-jerry",
+     "name": "Scary Jerry",
+     "role": "English Comedian"
     }
    ]
   },
@@ -5106,11 +5116,18 @@
    "title": "BIG BEN STAND UP MÅNDAGS-SKRATTET!",
    "performers": []
   },
-  "bigben|2027-03-02|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
+  "bigben|2027-03-02|20:00|BIG BEN STAND UP RISING STARS!": {
    "club": "bigben",
    "date": "2027-03-02",
    "time": "20:00",
-   "title": "BIG BEN STAND UP VARJE DAG 20.00!",
+   "title": "BIG BEN STAND UP RISING STARS!",
+   "performers": []
+  },
+  "bigben|2027-03-03|20:00|BIG BEN STAND UP ONSDAGS-PARTY!": {
+   "club": "bigben",
+   "date": "2027-03-03",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP ONSDAGS-PARTY!",
    "performers": []
   },
   "bigben|2027-03-08|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
