@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-06T17:48:23.994Z",
+ "updatedAt": "2026-12-07T21:41:52.890Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -3581,6 +3581,11 @@
      "slug": "tomas-engstrom",
      "name": "Tomas Engström",
      "role": "Komiker"
+    },
+    {
+     "slug": "andreas-nerstrom",
+     "name": "Andreas Nerström",
+     "role": "Komiker"
     }
    ]
   },
@@ -3677,13 +3682,33 @@
      "role": "Komiker"
     },
     {
-     "slug": "florian-tirnovan",
-     "name": "Florian Tirnovan",
+     "slug": "lisa-wermelin",
+     "name": "Lisa Wermelin",
      "role": "Komiker"
     },
     {
      "slug": "hanna-danmo",
      "name": "Hanna Danmo",
+     "role": "Komiker"
+    },
+    {
+     "slug": "pontus-sagvold",
+     "name": "Pontus Sagvold",
+     "role": "Komiker"
+    },
+    {
+     "slug": "august-rydell",
+     "name": "August Rydell",
+     "role": "Komiker"
+    },
+    {
+     "slug": "birgita-klepke-2",
+     "name": "Birgita Klepke",
+     "role": "Komiker"
+    },
+    {
+     "slug": "goran-sjoberg",
+     "name": "Göran Sjöberg",
      "role": "Komiker"
     },
     {
@@ -3792,6 +3817,13 @@
      "role": "Komiker"
     }
    ]
+  },
+  "comedynation|2026-12-12|19:00|En Stjärna Komedi om orimligaste recensioner": {
+   "club": "comedynation",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "title": "En Stjärna Komedi om orimligaste recensioner",
+   "performers": []
   },
   "bigben|2026-12-12|20:00|BIG BEN STAND UP LÖRDAGS-KLUBBEN!": {
    "club": "bigben",
@@ -3984,6 +4016,21 @@
      "role": "Komiker"
     },
     {
+     "slug": "kerim-hrustanovic",
+     "name": "Kerim Hrustanovic",
+     "role": "Komiker"
+    },
+    {
+     "slug": "filip-aulin",
+     "name": "Filip Aulin",
+     "role": "Komiker"
+    },
+    {
+     "slug": "tore-kullgren",
+     "name": "Tore Kullgren",
+     "role": "Support"
+    },
+    {
      "slug": "lisa-rut-sandbladh",
      "name": "Lisa-Rut Sandbladh",
      "role": "Rising Star"
@@ -4057,8 +4104,18 @@
      "role": "Komiker"
     },
     {
+     "slug": "harald-grundtman",
+     "name": "Harald Grundtman",
+     "role": "Komiker"
+    },
+    {
      "slug": "tobias-ojerfalk",
      "name": "Tobias Öjerfalk",
+     "role": "Komiker"
+    },
+    {
+     "slug": "charlie-michaelsen",
+     "name": "Charlie Michaelsen",
      "role": "Komiker"
     },
     {
@@ -4348,6 +4405,21 @@
      "slug": "nicholas-cajiao",
      "name": "Nicholas Cajiao",
      "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Komiker"
+    },
+    {
+     "slug": "yunchen-sun",
+     "name": "Yunchen Sun",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jimmy-wamala-2",
+     "name": "Jimmy Wamala",
+     "role": "Komiker"
     }
    ]
   },
@@ -4373,9 +4445,24 @@
      "role": "Komiker"
     },
     {
+     "slug": "foey-foey",
+     "name": "foey foey",
+     "role": "Komiker"
+    },
+    {
      "slug": "theo-azcarate-odhag",
      "name": "Theo Azcárate Odhag",
      "role": "Komiker"
+    },
+    {
+     "slug": "jimmy-wamala-2",
+     "name": "Jimmy Wamala",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
     }
    ]
   },
@@ -4548,14 +4635,24 @@
      "role": "Komiker"
     },
     {
-     "slug": "mahnoush-nayab",
-     "name": "Mahnoush Nayab",
+     "slug": "foey-foey",
+     "name": "foey foey",
      "role": "Komiker"
     },
     {
      "slug": "jonas-oldinger",
      "name": "Jonas Oldinger",
-     "role": "Dörren + komiker"
+     "role": "Komiker"
+    },
+    {
+     "slug": "mahnoush-nayab",
+     "name": "Mahnoush Nayab",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jimmy-wamala-2",
+     "name": "Jimmy Wamala",
+     "role": "Komiker"
     }
    ]
   },
@@ -5150,6 +5247,20 @@
    "date": "2027-03-04",
    "time": "20:00",
    "title": "BIG BEN STAND UP INTERNATIONAL NIGHT!!",
+   "performers": []
+  },
+  "bigben|2027-03-05|20:00|BIG BEN STAND UP FREDAGS-FEELING!": {
+   "club": "bigben",
+   "date": "2027-03-05",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP FREDAGS-FEELING!",
+   "performers": []
+  },
+  "bigben|2027-03-06|20:00|BIG BEN STAND UP LÖRDAGS-KLUBBEN!": {
+   "club": "bigben",
+   "date": "2027-03-06",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP LÖRDAGS-KLUBBEN!",
    "performers": []
   },
   "bigben|2027-03-08|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
