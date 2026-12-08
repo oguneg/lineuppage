@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-08T20:14:26.191Z",
+ "updatedAt": "2026-12-08T21:17:52.607Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -3750,11 +3750,6 @@
      "role": "Komiker"
     },
     {
-     "slug": "sebastian-frilund",
-     "name": "Sebastian Frilund",
-     "role": "Komiker"
-    },
-    {
      "slug": "saman-muradi",
      "name": "Saman Muradi",
      "role": "Komiker"
@@ -3767,6 +3762,11 @@
     {
      "slug": "dr-zero",
      "name": "Dr. Zero",
+     "role": "English Comedian"
+    },
+    {
+     "slug": "axel-tidelius-2",
+     "name": "Axel Tidelius",
      "role": "English Comedian"
     }
    ]
@@ -5312,6 +5312,13 @@
    "date": "2027-03-06",
    "time": "20:00",
    "title": "BIG BEN STAND UP LÖRDAGS-KLUBBEN!",
+   "performers": []
+  },
+  "bigben|2027-03-07|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
+   "club": "bigben",
+   "date": "2027-03-07",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP VARJE DAG 20.00!",
    "performers": []
   },
   "bigben|2027-03-08|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
