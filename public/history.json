@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-08T21:17:52.607Z",
+ "updatedAt": "2026-12-09T23:20:07.464Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -3768,6 +3768,11 @@
      "slug": "axel-tidelius-2",
      "name": "Axel Tidelius",
      "role": "English Comedian"
+    },
+    {
+     "slug": "maor-ben-shahar",
+     "name": "Maor Ben-Shahar",
+     "role": "English Comedian"
     }
    ]
   },
@@ -3931,6 +3936,11 @@
      "role": "Komiker"
     },
     {
+     "slug": "shiraz-ajmal-qadargmail-com",
+     "name": "Shiraz Qadar",
+     "role": "Komiker"
+    },
+    {
      "slug": "ami-hallberg-pauli",
      "name": "Ami Hallberg Pauli",
      "role": "Support"
@@ -4064,6 +4074,11 @@
     {
      "slug": "kerim-hrustanovic",
      "name": "Kerim Hrustanovic",
+     "role": "Komiker"
+    },
+    {
+     "slug": "isaias-tuolde",
+     "name": "Isaias Tuolde",
      "role": "Komiker"
     },
     {
@@ -5321,11 +5336,11 @@
    "title": "BIG BEN STAND UP VARJE DAG 20.00!",
    "performers": []
   },
-  "bigben|2027-03-08|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
+  "bigben|2027-03-08|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
    "date": "2027-03-08",
    "time": "20:00",
-   "title": "BIG BEN STAND UP VARJE DAG 20.00!",
+   "title": "BIG BEN STAND UP MÅNDAGS-SKRATTET!",
    "performers": []
   },
   "bigben|2027-03-18|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
