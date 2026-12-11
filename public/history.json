@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-09T23:59:40.435Z",
+ "updatedAt": "2026-12-11T01:24:09.997Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -3858,14 +3858,34 @@
      "role": "Komiker"
     },
     {
-     "slug": "anders-back",
-     "name": "Anders Back",
+     "slug": "leon-jamtin",
+     "name": "Leon Jämtin",
+     "role": "Komiker"
+    },
+    {
+     "slug": "tobias-ojerfalk",
+     "name": "Tobias Öjerfalk",
      "role": "Komiker"
     },
     {
      "slug": "peter-nitschke",
      "name": "Peter Nitschke",
      "role": "Komiker"
+    },
+    {
+     "slug": "kerim-hrustanovic",
+     "name": "Kerim Hrustanovic",
+     "role": "Komiker"
+    },
+    {
+     "slug": "goran-sjoberg",
+     "name": "Göran Sjöberg",
+     "role": "Komiker"
+    },
+    {
+     "slug": "darius-carcea",
+     "name": "Darius Carcea",
+     "role": "English Comedian"
     }
    ]
   },
@@ -3874,7 +3894,23 @@
    "date": "2026-12-12",
    "time": "19:00",
    "title": "En Stjärna Komedi om orimligaste recensioner",
-   "performers": []
+   "performers": [
+    {
+     "slug": "peter-lisinski",
+     "name": "Peter Lisinski",
+     "role": "Headline"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Headline"
+    },
+    {
+     "slug": "hjalmar-wide",
+     "name": "Hjalmar Wide",
+     "role": "Headline"
+    }
+   ]
   },
   "bigben|2026-12-12|20:00|BIG BEN STAND UP LÖRDAGS-KLUBBEN!": {
    "club": "bigben",
@@ -3926,13 +3962,13 @@
    "title": "BIG BEN STAND UP VARJE DAG 20.00!",
    "performers": [
     {
-     "slug": "amr-elhossiny",
-     "name": "Amr Elhossiny",
-     "role": "Komiker"
+     "slug": "damani-damani",
+     "name": "Damani Damani",
+     "role": "Konferencier"
     },
     {
-     "slug": "anders-back",
-     "name": "Anders Back",
+     "slug": "amr-elhossiny",
+     "name": "Amr Elhossiny",
      "role": "Komiker"
     },
     {
@@ -3941,9 +3977,24 @@
      "role": "Komiker"
     },
     {
+     "slug": "alexandersundelin",
+     "name": "Alexander Sundelin",
+     "role": "Komiker"
+    },
+    {
      "slug": "ami-hallberg-pauli",
      "name": "Ami Hallberg Pauli",
      "role": "Support"
+    },
+    {
+     "slug": "hansk",
+     "name": "Hans Kalldal",
+     "role": "Rising Star"
+    },
+    {
+     "slug": "lars-lennart-carlsson",
+     "name": "Lars-Lennart Carlsson",
+     "role": "Rising Star"
     }
    ]
   },
@@ -3992,6 +4043,11 @@
      "slug": "tomas-engstrom",
      "name": "Tomas Engström",
      "role": "Komiker"
+    },
+    {
+     "slug": "johanna-grenz",
+     "name": "Johanna Grenz",
+     "role": "Komiker"
     }
    ]
   },
@@ -4032,9 +4088,19 @@
      "role": "Komiker"
     },
     {
-     "slug": "ami-hallberg-pauli",
-     "name": "Ami Hallberg Pauli",
-     "role": "Support"
+     "slug": "katarina-tingstrom",
+     "name": "Katarina Tingström",
+     "role": "Komiker"
+    },
+    {
+     "slug": "lovis-blixt",
+     "name": "Lovis Blixt",
+     "role": "Komiker"
+    },
+    {
+     "slug": "sportyspice",
+     "name": "Petra Ohlin",
+     "role": "Rising Star"
     }
    ]
   },
@@ -4043,7 +4109,38 @@
    "date": "2026-12-16",
    "time": "19:00",
    "title": "Södermalms Svenska Standup Komedi- Onsdag",
-   "performers": []
+   "performers": [
+    {
+     "slug": "goran-sjoberg",
+     "name": "Göran Sjöberg",
+     "role": "Konferencier"
+    },
+    {
+     "slug": "andreas-atia",
+     "name": "Andreas Atia",
+     "role": "Komiker"
+    },
+    {
+     "slug": "filip-sjostedt",
+     "name": "Filip Sjöstedt",
+     "role": "Komiker"
+    },
+    {
+     "slug": "peter-lisinski",
+     "name": "Peter Lisinski",
+     "role": "Komiker"
+    },
+    {
+     "slug": "saman-muradi",
+     "name": "Saman Muradi",
+     "role": "Komiker"
+    },
+    {
+     "slug": "gugge-yucel",
+     "name": "Gugge Yücel",
+     "role": "Komiker"
+    }
+   ]
   },
   "bigben|2026-12-16|20:00|BIG BEN STAND UP ONSDAGS-PARTY!": {
    "club": "bigben",
@@ -4124,6 +4221,11 @@
     {
      "slug": "yunchen-sun",
      "name": "Yunchen Sun",
+     "role": "Komiker"
+    },
+    {
+     "slug": "nathaniel-glasser-skog",
+     "name": "Nathaniel Glasser Skog",
      "role": "Komiker"
     },
     {
@@ -4258,6 +4360,11 @@
    "title": "BIG BEN STAND UP SÖNDAGS-BIKTEN!",
    "performers": [
     {
+     "slug": "damani-damani",
+     "name": "Damani Damani",
+     "role": "Konferencier"
+    },
+    {
      "slug": "hjalmar-wide",
      "name": "Hjalmar Wide",
      "role": "Komiker"
@@ -4331,6 +4438,11 @@
      "role": "Komiker"
     },
     {
+     "slug": "kerim-hrustanovic",
+     "name": "Kerim Hrustanovic",
+     "role": "Komiker"
+    },
+    {
      "slug": "jonas-oldinger",
      "name": "Jonas Oldinger",
      "role": "Dörren + komiker"
@@ -4361,6 +4473,11 @@
     {
      "slug": "lena-wieweg",
      "name": "Lena Wieweg",
+     "role": "Komiker"
+    },
+    {
+     "slug": "amr-elhossiny",
+     "name": "Amr Elhossiny",
      "role": "Komiker"
     }
    ]
@@ -4450,6 +4567,16 @@
      "role": "Komiker"
     },
     {
+     "slug": "jonni-salimi",
+     "name": "Jonni Salimi",
+     "role": "Komiker"
+    },
+    {
+     "slug": "amr-elhossiny",
+     "name": "Amr Elhossiny",
+     "role": "Komiker"
+    },
+    {
      "slug": "dr-zero",
      "name": "Dr. Zero",
      "role": "English Comedian"
@@ -4485,6 +4612,16 @@
     {
      "slug": "jimmy-wamala-2",
      "name": "Jimmy Wamala",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonni-salimi",
+     "name": "Jonni Salimi",
+     "role": "Komiker"
+    },
+    {
+     "slug": "amr-elhossiny",
+     "name": "Amr Elhossiny",
      "role": "Komiker"
     }
    ]
@@ -4549,8 +4686,18 @@
      "role": "Komiker"
     },
     {
+     "slug": "torbjorn-nomell",
+     "name": "Torbjörn Nomell",
+     "role": "Komiker"
+    },
+    {
      "slug": "amr-elhossiny",
      "name": "Amr Elhossiny",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonni-salimi",
+     "name": "Jonni Salimi",
      "role": "Komiker"
     }
    ]
@@ -5341,6 +5488,13 @@
    "date": "2027-03-08",
    "time": "20:00",
    "title": "BIG BEN STAND UP MÅNDAGS-SKRATTET!",
+   "performers": []
+  },
+  "bigben|2027-03-09|20:00|BIG BEN STAND UP RISING STARS!": {
+   "club": "bigben",
+   "date": "2027-03-09",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP RISING STARS!",
    "performers": []
   },
   "bigben|2027-03-18|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
