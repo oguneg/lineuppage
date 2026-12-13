@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-13T01:05:27.532Z",
+ "updatedAt": "2026-12-13T23:41:20.991Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -4053,6 +4053,11 @@
      "slug": "andreas-nerstrom",
      "name": "Andreas Nerström",
      "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
     }
    ]
   },
@@ -4088,14 +4093,19 @@
      "role": "Komiker"
     },
     {
-     "slug": "katarina-tingstrom",
-     "name": "Katarina Tingström",
+     "slug": "jahnavi-wallin",
+     "name": "Jahnavi Wallin",
      "role": "Komiker"
     },
     {
      "slug": "lovis-blixt",
      "name": "Lovis Blixt",
      "role": "Komiker"
+    },
+    {
+     "slug": "fanny-holmberg",
+     "name": "Fanny Holmberg",
+     "role": "Rising Star"
     },
     {
      "slug": "sportyspice",
@@ -4489,6 +4499,11 @@
    "title": "BIG BEN STAND UP ONSDAGS-PARTY!",
    "performers": [
     {
+     "slug": "dr-zero",
+     "name": "Dr. Zero",
+     "role": "Konferencier"
+    },
+    {
      "slug": "florian-tirnovan",
      "name": "Florian Tirnovan",
      "role": "Komiker"
@@ -4763,7 +4778,13 @@
    "date": "2026-12-30",
    "time": "20:00",
    "title": "BIG BEN STAND UP ONSDAGS-PARTY!",
-   "performers": []
+   "performers": [
+    {
+     "slug": "dr-zero",
+     "name": "Dr. Zero",
+     "role": "Konferencier"
+    }
+   ]
   },
   "bigben|2026-12-31|20:00|BIG BEN STAND UP INTERNATIONAL NIGHT!!": {
    "club": "bigben",
@@ -4828,6 +4849,11 @@
      "slug": "yunchen-sun",
      "name": "Yunchen Sun",
      "role": "Komiker"
+    },
+    {
+     "slug": "dr-zero",
+     "name": "Dr. Zero",
+     "role": "Komiker"
     }
    ]
   },
@@ -4874,7 +4900,13 @@
    "date": "2027-01-03",
    "time": "20:00",
    "title": "BIG BEN STAND UP VARJE DAG 20.00!",
-   "performers": []
+   "performers": [
+    {
+     "slug": "damani-damani",
+     "name": "Damani Damani",
+     "role": "Konferencier"
+    }
+   ]
   },
   "bigben|2027-01-04|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -4896,6 +4928,11 @@
    "title": "BIG BEN STAND UP RISING STARS!",
    "performers": [
     {
+     "slug": "goran-sjoberg",
+     "name": "Göran Sjöberg",
+     "role": "Konferencier"
+    },
+    {
      "slug": "mikael-lundh",
      "name": "Mikael Lundh",
      "role": "Komiker"
@@ -4911,6 +4948,16 @@
     {
      "slug": "nalle-ahlgren",
      "name": "Nalle Ahlgren",
+     "role": "Komiker"
+    },
+    {
+     "slug": "alma-friberg",
+     "name": "Alma Friberg",
+     "role": "Komiker"
+    },
+    {
+     "slug": "sara-jagborn",
+     "name": "Sara Jägborn",
      "role": "Komiker"
     }
    ]
@@ -5005,6 +5052,11 @@
    "time": "20:00",
    "title": "BIG BEN STAND UP VARJE DAG 20.00!",
    "performers": [
+    {
+     "slug": "damani-damani",
+     "name": "Damani Damani",
+     "role": "Konferencier"
+    },
     {
      "slug": "scary-jerry",
      "name": "Scary Jerry",
@@ -5516,6 +5568,13 @@
    "date": "2027-03-11",
    "time": "20:00",
    "title": "BIG BEN STAND UP INTERNATIONAL NIGHT!!",
+   "performers": []
+  },
+  "bigben|2027-03-12|20:00|BIG BEN STAND UP FREDAGS-FEELING!": {
+   "club": "bigben",
+   "date": "2027-03-12",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP FREDAGS-FEELING!",
    "performers": []
   },
   "bigben|2027-03-18|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
