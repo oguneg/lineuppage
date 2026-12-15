@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-14T00:45:56.665Z",
+ "updatedAt": "2026-12-15T04:54:57.505Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -4126,6 +4126,16 @@
      "role": "Konferencier"
     },
     {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Komiker"
+    },
+    {
+     "slug": "torbjorn-nomell",
+     "name": "Torbjörn Nomell",
+     "role": "Komiker"
+    },
+    {
      "slug": "andreas-atia",
      "name": "Andreas Atia",
      "role": "Komiker"
@@ -4149,6 +4159,11 @@
      "slug": "gugge-yucel",
      "name": "Gugge Yücel",
      "role": "Komiker"
+    },
+    {
+     "slug": "scary-jerry",
+     "name": "Scary Jerry",
+     "role": "English Comedian"
     }
    ]
   },
@@ -4191,6 +4206,11 @@
     {
      "slug": "filip-aulin",
      "name": "Filip Aulin",
+     "role": "Komiker"
+    },
+    {
+     "slug": "cappuccino-brown",
+     "name": "Cappuccino Brown",
      "role": "Komiker"
     },
     {
@@ -5575,6 +5595,13 @@
    "date": "2027-03-12",
    "time": "20:00",
    "title": "BIG BEN STAND UP FREDAGS-FEELING!",
+   "performers": []
+  },
+  "bigben|2027-03-13|20:00|BIG BEN STAND UP LÖRDAGS-KLUBBEN!": {
+   "club": "bigben",
+   "date": "2027-03-13",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP LÖRDAGS-KLUBBEN!",
    "performers": []
   },
   "bigben|2027-03-18|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
