@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-15T06:30:15.263Z",
+ "updatedAt": "2026-12-16T03:38:43.819Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -4159,11 +4159,6 @@
      "slug": "gugge-yucel",
      "name": "Gugge Yücel",
      "role": "Komiker"
-    },
-    {
-     "slug": "scary-jerry",
-     "name": "Scary Jerry",
-     "role": "English Comedian"
     }
    ]
   },
@@ -4184,11 +4179,6 @@
      "role": "Komiker"
     },
     {
-     "slug": "hjalmar-wide",
-     "name": "Hjalmar Wide",
-     "role": "Komiker"
-    },
-    {
      "slug": "saga-nord",
      "name": "Saga Nord",
      "role": "Komiker"
@@ -4206,6 +4196,11 @@
     {
      "slug": "filip-aulin",
      "name": "Filip Aulin",
+     "role": "Komiker"
+    },
+    {
+     "slug": "goran-sjoberg",
+     "name": "Göran Sjöberg",
      "role": "Komiker"
     },
     {
@@ -4230,7 +4225,38 @@
    "date": "2026-12-17",
    "time": "19:00",
    "title": "Full English Standup Comedy Thursdays",
-   "performers": []
+   "performers": [
+    {
+     "slug": "razvan-ionescu",
+     "name": "Razvan Ionescu",
+     "role": "Konferencier"
+    },
+    {
+     "slug": "viktoria-alexeeva-viktorsdottir",
+     "name": "Viktoria Alexeeva Viktorsdottir",
+     "role": "Komiker"
+    },
+    {
+     "slug": "cappuccino-brown",
+     "name": "Cappuccino Brown",
+     "role": "Komiker"
+    },
+    {
+     "slug": "atharva-hingne",
+     "name": "Atharva Hingne",
+     "role": "Komiker"
+    },
+    {
+     "slug": "peter-lisinski",
+     "name": "Peter Lisinski",
+     "role": "English Comedian"
+    },
+    {
+     "slug": "dr-zero",
+     "name": "Dr. Zero",
+     "role": "English Comedian"
+    }
+   ]
   },
   "bigben|2026-12-17|20:00|BIG BEN STAND UP INTERNATIONAL NIGHT!!": {
    "club": "bigben",
@@ -5602,6 +5628,13 @@
    "date": "2027-03-13",
    "time": "20:00",
    "title": "BIG BEN STAND UP LÖRDAGS-KLUBBEN!",
+   "performers": []
+  },
+  "bigben|2027-03-14|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
+   "club": "bigben",
+   "date": "2027-03-14",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP VARJE DAG 20.00!",
    "performers": []
   },
   "bigben|2027-03-18|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
