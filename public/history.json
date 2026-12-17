@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-16T19:24:29.332Z",
+ "updatedAt": "2026-12-17T14:59:42.090Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -5635,6 +5635,13 @@
    "date": "2027-03-14",
    "time": "20:00",
    "title": "BIG BEN STAND UP VARJE DAG 20.00!",
+   "performers": []
+  },
+  "bigben|2027-03-15|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
+   "club": "bigben",
+   "date": "2027-03-15",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP MÅNDAGS-SKRATTET!",
    "performers": []
   },
   "bigben|2027-03-18|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
