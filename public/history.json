@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-17T15:45:28.423Z",
+ "updatedAt": "2026-12-18T14:52:26.559Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -4535,6 +4535,26 @@
      "slug": "amr-elhossiny",
      "name": "Amr Elhossiny",
      "role": "Komiker"
+    },
+    {
+     "slug": "anders-back",
+     "name": "Anders Back",
+     "role": "Komiker"
+    },
+    {
+     "slug": "peter-lisinski",
+     "name": "Peter Lisinski",
+     "role": "Komiker"
+    },
+    {
+     "slug": "emelie-westren",
+     "name": "Emelie Westrén",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
     }
    ]
   },
@@ -4582,6 +4602,11 @@
     {
      "slug": "yunchen-sun",
      "name": "Yunchen Sun",
+     "role": "Komiker"
+    },
+    {
+     "slug": "lucas-karlsson",
+     "name": "Lucas Karlsson",
      "role": "Komiker"
     },
     {
@@ -4808,13 +4833,43 @@
      "role": "Komiker"
     },
     {
+     "slug": "johannes-hakala",
+     "name": "Johannes Hakala",
+     "role": "Komiker"
+    },
+    {
      "slug": "lisa-wermelin",
      "name": "Lisa Wermelin",
      "role": "Komiker"
     },
     {
+     "slug": "isaias-tuolde",
+     "name": "Isaias Tuolde",
+     "role": "Komiker"
+    },
+    {
+     "slug": "alma-friberg",
+     "name": "Alma Friberg",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
+    },
+    {
      "slug": "nicholas-cajiao",
      "name": "Nicholas Cajiao",
+     "role": "Rising Star"
+    },
+    {
+     "slug": "emma-kallgren",
+     "name": "Emma Källgren",
+     "role": "Rising Star"
+    },
+    {
+     "slug": "lena-wieweg",
+     "name": "Lena Wieweg",
      "role": "Rising Star"
     }
    ]
@@ -4826,9 +4881,24 @@
    "title": "BIG BEN STAND UP ONSDAGS-PARTY!",
    "performers": [
     {
-     "slug": "dr-zero",
-     "name": "Dr. Zero",
+     "slug": "ebba-rosencrantz-2",
+     "name": "Ebba Rosencrantz",
      "role": "Konferencier"
+    },
+    {
+     "slug": "alma-friberg",
+     "name": "Alma Friberg",
+     "role": "Komiker"
+    },
+    {
+     "slug": "andreas-thelander",
+     "name": "Andreas Thelander",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
     }
    ]
   },
@@ -4992,8 +5062,18 @@
    "title": "BIG BEN STAND UP ONSDAGS-PARTY!",
    "performers": [
     {
+     "slug": "ebba-rosencrantz-2",
+     "name": "Ebba Rosencrantz",
+     "role": "Konferencier"
+    },
+    {
      "slug": "nalle-ahlgren",
      "name": "Nalle Ahlgren",
+     "role": "Komiker"
+    },
+    {
+     "slug": "joakim-thorn",
+     "name": "Joakim Thörn",
      "role": "Komiker"
     },
     {
@@ -5005,6 +5085,16 @@
      "slug": "sara-jagborn",
      "name": "Sara Jägborn",
      "role": "Komiker"
+    },
+    {
+     "slug": "jonas-lindberg",
+     "name": "Jonas Lindberg",
+     "role": "Komiker"
+    },
+    {
+     "slug": "damani-damani",
+     "name": "Damani Damani",
+     "role": "Dörren + komiker"
     }
    ]
   },
@@ -5141,7 +5231,28 @@
    "date": "2027-01-13",
    "time": "20:00",
    "title": "BIG BEN STAND UP ONSDAGS-PARTY!",
-   "performers": []
+   "performers": [
+    {
+     "slug": "ebba-rosencrantz-2",
+     "name": "Ebba Rosencrantz",
+     "role": "Konferencier"
+    },
+    {
+     "slug": "mahnoush-nayab",
+     "name": "Mahnoush Nayab",
+     "role": "Komiker"
+    },
+    {
+     "slug": "anton-persson-2",
+     "name": "Anton Persson",
+     "role": "Komiker"
+    },
+    {
+     "slug": "harald-grundtman",
+     "name": "Harald Grundtman",
+     "role": "Komiker"
+    }
+   ]
   },
   "bigben|2027-01-14|20:00|BIG BEN STAND UP INTERNATIONAL NIGHT!!": {
    "club": "bigben",
@@ -5642,6 +5753,13 @@
    "date": "2027-03-15",
    "time": "20:00",
    "title": "BIG BEN STAND UP MÅNDAGS-SKRATTET!",
+   "performers": []
+  },
+  "bigben|2027-03-16|20:00|BIG BEN STAND UP RISING STARS!": {
+   "club": "bigben",
+   "date": "2027-03-16",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP RISING STARS!",
    "performers": []
   },
   "bigben|2027-03-18|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
