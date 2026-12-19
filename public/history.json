@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-19T14:00:00.923Z",
+ "updatedAt": "2026-12-19T14:56:47.505Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -4504,6 +4504,11 @@
      "role": "Komiker"
     },
     {
+     "slug": "jorgen-sandberg",
+     "name": "Jörgen Sandberg",
+     "role": "Komiker"
+    },
+    {
      "slug": "jonas-oldinger",
      "name": "Jonas Oldinger",
      "role": "Dörren + komiker"
@@ -5774,11 +5779,11 @@
    "title": "BIG BEN STAND UP ONSDAGS-PARTY!",
    "performers": []
   },
-  "bigben|2027-03-18|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
+  "bigben|2027-03-18|20:00|BIG BEN STAND UP INTERNATIONAL NIGHT!!": {
    "club": "bigben",
    "date": "2027-03-18",
    "time": "20:00",
-   "title": "BIG BEN STAND UP VARJE DAG 20.00!",
+   "title": "BIG BEN STAND UP INTERNATIONAL NIGHT!!",
    "performers": []
   },
   "bigben|2027-03-27|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
