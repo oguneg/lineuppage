@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-19T14:56:47.505Z",
+ "updatedAt": "2026-12-20T14:19:58.231Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -4449,6 +4449,21 @@
      "slug": "anders-back",
      "name": "Anders Back",
      "role": "Komiker"
+    },
+    {
+     "slug": "mo-alsaadi",
+     "name": "Mo Alsaadi",
+     "role": "Komiker"
+    },
+    {
+     "slug": "sofie-linden",
+     "name": "Sofie Lindén",
+     "role": "Komiker"
+    },
+    {
+     "slug": "lucas-karlsson",
+     "name": "Lucas Karlsson",
+     "role": "Komiker"
     }
    ]
   },
@@ -4772,6 +4787,11 @@
    "title": "BIG BEN STAND UP VARJE DAG 20.00!",
    "performers": [
     {
+     "slug": "goran-sjoberg",
+     "name": "Göran Sjöberg",
+     "role": "Konferencier"
+    },
+    {
      "slug": "florian-tirnovan",
      "name": "Florian Tirnovan",
      "role": "Komiker"
@@ -4792,9 +4812,29 @@
      "role": "Komiker"
     },
     {
+     "slug": "peter-lisinski",
+     "name": "Peter Lisinski",
+     "role": "Komiker"
+    },
+    {
      "slug": "jonni-salimi",
      "name": "Jonni Salimi",
      "role": "Komiker"
+    },
+    {
+     "slug": "erik-burger-2",
+     "name": "Erik Burger",
+     "role": "Komiker"
+    },
+    {
+     "slug": "gabriele-ambrogi",
+     "name": "Gabriele Ambrogi",
+     "role": "Komiker"
+    },
+    {
+     "slug": "emma-kallgren",
+     "name": "Emma Källgren",
+     "role": "Rising Star"
     }
    ]
   },
@@ -4822,6 +4862,11 @@
     {
      "slug": "amr-elhossiny",
      "name": "Amr Elhossiny",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonni-salimi",
+     "name": "Jonni Salimi",
      "role": "Komiker"
     }
    ]
@@ -4896,6 +4941,11 @@
      "role": "Konferencier"
     },
     {
+     "slug": "amr-elhossiny",
+     "name": "Amr Elhossiny",
+     "role": "Komiker"
+    },
+    {
      "slug": "alma-friberg",
      "name": "Alma Friberg",
      "role": "Komiker"
@@ -4906,9 +4956,19 @@
      "role": "Komiker"
     },
     {
+     "slug": "lovis-blixt",
+     "name": "Lovis Blixt",
+     "role": "Komiker"
+    },
+    {
      "slug": "jonas-oldinger",
      "name": "Jonas Oldinger",
      "role": "Dörren + komiker"
+    },
+    {
+     "slug": "darius-carcea",
+     "name": "Darius Carcea",
+     "role": "English Comedian"
     }
    ]
   },
