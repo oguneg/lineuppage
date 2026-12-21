@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-20T15:11:57.375Z",
+ "updatedAt": "2026-12-21T17:48:24.367Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -4711,6 +4711,11 @@
      "role": "Komiker"
     },
     {
+     "slug": "foey-foey",
+     "name": "foey foey",
+     "role": "Komiker"
+    },
+    {
      "slug": "jonas-oldinger",
      "name": "Jonas Oldinger",
      "role": "Komiker"
@@ -4766,6 +4771,11 @@
     {
      "slug": "theo-azcarate-odhag",
      "name": "Theo Azcárate Odhag",
+     "role": "Komiker"
+    },
+    {
+     "slug": "yunchen-sun",
+     "name": "Yunchen Sun",
      "role": "Komiker"
     },
     {
@@ -5844,6 +5854,13 @@
    "date": "2027-03-18",
    "time": "20:00",
    "title": "BIG BEN STAND UP INTERNATIONAL NIGHT!!",
+   "performers": []
+  },
+  "bigben|2027-03-19|20:00|BIG BEN STAND UP FREDAGS-FEELING!": {
+   "club": "bigben",
+   "date": "2027-03-19",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP FREDAGS-FEELING!",
    "performers": []
   },
   "bigben|2027-03-27|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
