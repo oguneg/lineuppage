@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-21T17:48:24.367Z",
+ "updatedAt": "2026-12-21T18:51:32.855Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -4630,13 +4630,13 @@
      "role": "Komiker"
     },
     {
-     "slug": "lucas-karlsson",
-     "name": "Lucas Karlsson",
-     "role": "Komiker"
-    },
-    {
      "slug": "jonas-oldinger",
      "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
+    },
+    {
+     "slug": "damani-damani",
+     "name": "Damani Damani",
      "role": "Dörren + komiker"
     }
    ]
@@ -5861,6 +5861,13 @@
    "date": "2027-03-19",
    "time": "20:00",
    "title": "BIG BEN STAND UP FREDAGS-FEELING!",
+   "performers": []
+  },
+  "bigben|2027-03-20|20:00|BIG BEN STAND UP LÖRDAGS-KLUBBEN!": {
+   "club": "bigben",
+   "date": "2027-03-20",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP LÖRDAGS-KLUBBEN!",
    "performers": []
   },
   "bigben|2027-03-27|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
