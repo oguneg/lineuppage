@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-25T16:28:29.543Z",
+ "updatedAt": "2026-12-26T14:49:50.712Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -4968,6 +4968,11 @@
     {
      "slug": "andreas-thelander",
      "name": "Andreas Thelander",
+     "role": "Komiker"
+    },
+    {
+     "slug": "gabriele-ambrogi",
+     "name": "Gabriele Ambrogi",
      "role": "Komiker"
     },
     {
