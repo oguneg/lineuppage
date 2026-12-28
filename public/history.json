@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-27T16:01:28.693Z",
+ "updatedAt": "2026-12-28T18:52:22.505Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -4890,8 +4890,18 @@
      "role": "Komiker"
     },
     {
+     "slug": "alma-friberg",
+     "name": "Alma Friberg",
+     "role": "Komiker"
+    },
+    {
      "slug": "cappuccino-brown",
      "name": "Cappuccino Brown",
+     "role": "Komiker"
+    },
+    {
+     "slug": "fernando-fernando-2",
+     "name": "Fernando Fernando",
      "role": "Komiker"
     }
    ]
@@ -4933,6 +4943,16 @@
      "role": "Komiker"
     },
     {
+     "slug": "cappuccino-brown",
+     "name": "Cappuccino Brown",
+     "role": "Komiker"
+    },
+    {
+     "slug": "lasse-n",
+     "name": "Lasse Nilsen",
+     "role": "Komiker"
+    },
+    {
      "slug": "jonas-oldinger",
      "name": "Jonas Oldinger",
      "role": "Dörren + komiker"
@@ -4940,11 +4960,6 @@
     {
      "slug": "nicholas-cajiao",
      "name": "Nicholas Cajiao",
-     "role": "Rising Star"
-    },
-    {
-     "slug": "lena-wieweg",
-     "name": "Lena Wieweg",
      "role": "Rising Star"
     }
    ]
@@ -5029,9 +5044,14 @@
      "role": "Komiker"
     },
     {
-     "slug": "scary-jerry",
-     "name": "Scary Jerry",
-     "role": "Rising Star"
+     "slug": "lovis-blixt",
+     "name": "Lovis Blixt",
+     "role": "Komiker"
+    },
+    {
+     "slug": "axel-tidelius-2",
+     "name": "Axel Tidelius",
+     "role": "Komiker"
     }
    ]
   },
@@ -5041,6 +5061,11 @@
    "time": "20:00",
    "title": "BIG BEN STAND UP FREDAGS-FEELING!",
    "performers": [
+    {
+     "slug": "dr-zero",
+     "name": "Dr. Zero",
+     "role": "Konferencier"
+    },
     {
      "slug": "nalle-ahlgren",
      "name": "Nalle Ahlgren",
@@ -5062,9 +5087,14 @@
      "role": "Komiker"
     },
     {
-     "slug": "dr-zero",
-     "name": "Dr. Zero",
+     "slug": "cappuccino-brown",
+     "name": "Cappuccino Brown",
      "role": "Komiker"
+    },
+    {
+     "slug": "brennan-dilts-2",
+     "name": "Brennan Dilts",
+     "role": "English Comedian"
     }
    ]
   },
@@ -5102,6 +5132,21 @@
     {
      "slug": "jimmy-wamala-2",
      "name": "Jimmy Wamala",
+     "role": "Komiker"
+    },
+    {
+     "slug": "alma-friberg",
+     "name": "Alma Friberg",
+     "role": "Komiker"
+    },
+    {
+     "slug": "cappuccino-brown",
+     "name": "Cappuccino Brown",
+     "role": "Komiker"
+    },
+    {
+     "slug": "fernando-fernando-2",
+     "name": "Fernando Fernando",
      "role": "Komiker"
     }
    ]
@@ -5250,6 +5295,21 @@
     {
      "slug": "mahnoush-nayab",
      "name": "Mahnoush Nayab",
+     "role": "Komiker"
+    },
+    {
+     "slug": "alma-friberg",
+     "name": "Alma Friberg",
+     "role": "Komiker"
+    },
+    {
+     "slug": "harald-grundtman",
+     "name": "Harald Grundtman",
+     "role": "Komiker"
+    },
+    {
+     "slug": "august-rydell",
+     "name": "August Rydell",
      "role": "Komiker"
     },
     {
@@ -5556,6 +5616,13 @@
    "title": "BIG BEN STAND UP RISING STARS!",
    "performers": []
   },
+  "comedynation|2027-02-03|19:00|Södermalms Svenska Standup Komedi- Onsdag": {
+   "club": "comedynation",
+   "date": "2027-02-03",
+   "time": "19:00",
+   "title": "Södermalms Svenska Standup Komedi- Onsdag",
+   "performers": []
+  },
   "bigben|2027-02-03|20:00|BIG BEN STAND UP ONSDAGS-PARTY!": {
    "club": "bigben",
    "date": "2027-02-03",
@@ -5610,6 +5677,13 @@
    "date": "2027-02-09",
    "time": "20:00",
    "title": "BIG BEN STAND UP RISING STARS!",
+   "performers": []
+  },
+  "comedynation|2027-02-10|19:00|Södermalms Svenska Standup Komedi- Onsdag": {
+   "club": "comedynation",
+   "date": "2027-02-10",
+   "time": "19:00",
+   "title": "Södermalms Svenska Standup Komedi- Onsdag",
    "performers": []
   },
   "bigben|2027-02-10|20:00|BIG BEN STAND UP ONSDAGS-PARTY!": {
@@ -5675,6 +5749,13 @@
    "title": "BIG BEN STAND UP RISING STARS!",
    "performers": []
   },
+  "comedynation|2027-02-17|19:00|Södermalms Svenska Standup Komedi- Onsdag": {
+   "club": "comedynation",
+   "date": "2027-02-17",
+   "time": "19:00",
+   "title": "Södermalms Svenska Standup Komedi- Onsdag",
+   "performers": []
+  },
   "bigben|2027-02-17|20:00|BIG BEN STAND UP ONSDAGS-PARTY!": {
    "club": "bigben",
    "date": "2027-02-17",
@@ -5729,6 +5810,13 @@
    "date": "2027-02-23",
    "time": "20:00",
    "title": "BIG BEN STAND UP RISING STARS!",
+   "performers": []
+  },
+  "comedynation|2027-02-24|19:00|Södermalms Svenska Standup Komedi- Onsdag": {
+   "club": "comedynation",
+   "date": "2027-02-24",
+   "time": "19:00",
+   "title": "Södermalms Svenska Standup Komedi- Onsdag",
    "performers": []
   },
   "bigben|2027-02-24|20:00|BIG BEN STAND UP ONSDAGS-PARTY!": {
@@ -5792,6 +5880,13 @@
    "date": "2027-03-02",
    "time": "20:00",
    "title": "BIG BEN STAND UP RISING STARS!",
+   "performers": []
+  },
+  "comedynation|2027-03-03|19:00|Södermalms Svenska Standup Komedi- Onsdag": {
+   "club": "comedynation",
+   "date": "2027-03-03",
+   "time": "19:00",
+   "title": "Södermalms Svenska Standup Komedi- Onsdag",
    "performers": []
   },
   "bigben|2027-03-03|20:00|BIG BEN STAND UP ONSDAGS-PARTY!": {
@@ -5962,11 +6057,18 @@
    "title": "BIG BEN STAND UP INTERNATIONAL NIGHT!!",
    "performers": []
   },
-  "bigben|2027-03-27|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
+  "bigben|2027-03-26|20:00|BIG BEN STAND UP FREDAGS-FEELING!": {
+   "club": "bigben",
+   "date": "2027-03-26",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP FREDAGS-FEELING!",
+   "performers": []
+  },
+  "bigben|2027-03-27|20:00|BIG BEN STAND UP LÖRDAGS-KLUBBEN!": {
    "club": "bigben",
    "date": "2027-03-27",
    "time": "20:00",
-   "title": "BIG BEN STAND UP VARJE DAG 20.00!",
+   "title": "BIG BEN STAND UP LÖRDAGS-KLUBBEN!",
    "performers": []
   },
   "bigben|2027-03-28|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
