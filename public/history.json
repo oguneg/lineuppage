@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-28T19:58:08.237Z",
+ "updatedAt": "2026-12-29T16:24:16.275Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -4998,6 +4998,16 @@
     {
      "slug": "lovis-blixt",
      "name": "Lovis Blixt",
+     "role": "Komiker"
+    },
+    {
+     "slug": "august-rydell",
+     "name": "August Rydell",
+     "role": "Komiker"
+    },
+    {
+     "slug": "fernando-fernando-2",
+     "name": "Fernando Fernando",
      "role": "Komiker"
     },
     {
