@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-29T16:24:16.275Z",
+ "updatedAt": "2026-12-29T17:08:22.707Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -5054,6 +5054,16 @@
      "role": "Komiker"
     },
     {
+     "slug": "isaias-tuolde",
+     "name": "Isaias Tuolde",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonni-salimi",
+     "name": "Jonni Salimi",
+     "role": "Komiker"
+    },
+    {
      "slug": "lovis-blixt",
      "name": "Lovis Blixt",
      "role": "Komiker"
@@ -5079,6 +5089,11 @@
     {
      "slug": "nalle-ahlgren",
      "name": "Nalle Ahlgren",
+     "role": "Komiker"
+    },
+    {
+     "slug": "johannes-hakala",
+     "name": "Johannes Hakala",
      "role": "Komiker"
     },
     {
