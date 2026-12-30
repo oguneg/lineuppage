@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-29T17:08:22.707Z",
+ "updatedAt": "2026-12-30T13:06:44.670Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -5072,6 +5072,11 @@
      "slug": "axel-tidelius-2",
      "name": "Axel Tidelius",
      "role": "Komiker"
+    },
+    {
+     "slug": "charlie-michaelsen",
+     "name": "Charlie Michaelsen",
+     "role": "Komiker"
     }
    ]
   },
@@ -6096,11 +6101,11 @@
    "title": "BIG BEN STAND UP LÖRDAGS-KLUBBEN!",
    "performers": []
   },
-  "bigben|2027-03-28|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
+  "bigben|2027-03-28|20:00|BIG BEN STAND UP SÖNDAGS-BIKTEN!": {
    "club": "bigben",
    "date": "2027-03-28",
    "time": "20:00",
-   "title": "BIG BEN STAND UP VARJE DAG 20.00!",
+   "title": "BIG BEN STAND UP SÖNDAGS-BIKTEN!",
    "performers": []
   },
   "bigben|2027-03-30|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
