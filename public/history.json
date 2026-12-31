@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-30T16:57:02.339Z",
+ "updatedAt": "2026-12-31T16:15:00.473Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -5054,16 +5054,6 @@
      "role": "Komiker"
     },
     {
-     "slug": "isaias-tuolde",
-     "name": "Isaias Tuolde",
-     "role": "Komiker"
-    },
-    {
-     "slug": "jonni-salimi",
-     "name": "Jonni Salimi",
-     "role": "Komiker"
-    },
-    {
      "slug": "lovis-blixt",
      "name": "Lovis Blixt",
      "role": "Komiker"
@@ -5077,6 +5067,16 @@
      "slug": "charlie-michaelsen",
      "name": "Charlie Michaelsen",
      "role": "Komiker"
+    },
+    {
+     "slug": "johannes-hakala",
+     "name": "Johannes Hakala",
+     "role": "Komiker"
+    },
+    {
+     "slug": "abbe-noir",
+     "name": "Abbé Noir",
+     "role": "English Comedian"
     }
    ]
   },
@@ -5204,6 +5204,46 @@
      "slug": "jimmmy-wamala",
      "name": "Jimmy. Wamala",
      "role": "Konferencier"
+    },
+    {
+     "slug": "tomas-engstrom",
+     "name": "Tomas Engström",
+     "role": "Komiker"
+    },
+    {
+     "slug": "alma-friberg",
+     "name": "Alma Friberg",
+     "role": "Komiker"
+    },
+    {
+     "slug": "andreas-nerstrom",
+     "name": "Andreas Nerström",
+     "role": "Komiker"
+    },
+    {
+     "slug": "harald-grundtman",
+     "name": "Harald Grundtman",
+     "role": "Komiker"
+    },
+    {
+     "slug": "andreas-atia",
+     "name": "Andreas Atia",
+     "role": "Komiker"
+    },
+    {
+     "slug": "maria-heilinger-shalan",
+     "name": "Maria Heilinger-Shalan",
+     "role": "Komiker"
+    },
+    {
+     "slug": "florian-tirnovan",
+     "name": "Florian Tirnovan",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
     }
    ]
   },
@@ -5222,6 +5262,46 @@
      "slug": "mikael-lundh",
      "name": "Mikael Lundh",
      "role": "Komiker"
+    },
+    {
+     "slug": "alma-friberg",
+     "name": "Alma Friberg",
+     "role": "Komiker"
+    },
+    {
+     "slug": "mo-alsaadi",
+     "name": "Mo Alsaadi",
+     "role": "Komiker"
+    },
+    {
+     "slug": "peter-lisinski",
+     "name": "Peter Lisinski",
+     "role": "Komiker"
+    },
+    {
+     "slug": "pontus-sagvold",
+     "name": "Pontus Sagvold",
+     "role": "Komiker"
+    },
+    {
+     "slug": "lasse-n",
+     "name": "Lasse Nilsen",
+     "role": "Komiker"
+    },
+    {
+     "slug": "celia-gallais",
+     "name": "Célia Gallais",
+     "role": "Komiker"
+    },
+    {
+     "slug": "mahnoush-nayab",
+     "name": "Mahnoush Nayab",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonas-oldinger",
+     "name": "Jonas Oldinger",
+     "role": "Dörren + komiker"
     }
    ]
   },
@@ -5395,6 +5475,46 @@
      "slug": "jimmmy-wamala",
      "name": "Jimmy. Wamala",
      "role": "Konferencier"
+    },
+    {
+     "slug": "ruben-lenninger",
+     "name": "Ruben Lenninger",
+     "role": "Komiker"
+    },
+    {
+     "slug": "hjalmar-wide",
+     "name": "Hjalmar Wide",
+     "role": "Komiker"
+    },
+    {
+     "slug": "anton-persson-2",
+     "name": "Anton Persson",
+     "role": "Komiker"
+    },
+    {
+     "slug": "tor-hakan-svensson",
+     "name": "Tor Håkan Svensson",
+     "role": "Komiker"
+    },
+    {
+     "slug": "andreas-nerstrom",
+     "name": "Andreas Nerström",
+     "role": "Komiker"
+    },
+    {
+     "slug": "jonni-salimi",
+     "name": "Jonni Salimi",
+     "role": "Komiker"
+    },
+    {
+     "slug": "hampus-malmgren",
+     "name": "Hampus Malmgren",
+     "role": "Komiker"
+    },
+    {
+     "slug": "florian-tirnovan",
+     "name": "Florian Tirnovan",
+     "role": "Komiker"
     }
    ]
   },
@@ -5472,7 +5592,58 @@
    "date": "2027-01-18",
    "time": "20:00",
    "title": "BIG BEN STAND UP MÅNDAGS-SKRATTET!",
-   "performers": []
+   "performers": [
+    {
+     "slug": "jimmy-wamala",
+     "name": "Jimmy Wamala",
+     "role": "Konferencier"
+    },
+    {
+     "slug": "erik-adriansson",
+     "name": "Erik Adriansson",
+     "role": "Komiker"
+    },
+    {
+     "slug": "hjalmar-wide",
+     "name": "Hjalmar Wide",
+     "role": "Komiker"
+    },
+    {
+     "slug": "harald-grundtman",
+     "name": "Harald Grundtman",
+     "role": "Komiker"
+    },
+    {
+     "slug": "anton-gunnarsson",
+     "name": "Anton Gunnarsson",
+     "role": "Komiker"
+    },
+    {
+     "slug": "tomas-engstrom",
+     "name": "Tomas Engström",
+     "role": "Komiker"
+    },
+    {
+     "slug": "hampus-malmgren",
+     "name": "Hampus Malmgren",
+     "role": "Komiker"
+    },
+    {
+     "slug": "fernando-fernando-2",
+     "name": "Fernando Fernando",
+     "role": "Komiker"
+    },
+    {
+     "slug": "andreas-atia",
+     "name": "Andreas Atia",
+     "role": "Komiker"
+    },
+    {
+     "slug": "florian-tirnovan",
+     "name": "Florian Tirnovan",
+     "role": "Komiker"
+    }
+   ]
   },
   "bigben|2027-01-19|20:00|BIG BEN STAND UP RISING STARS!": {
    "club": "bigben",
@@ -5554,7 +5725,43 @@
    "date": "2027-01-25",
    "time": "20:00",
    "title": "BIG BEN STAND UP MÅNDAGS-SKRATTET!",
-   "performers": []
+   "performers": [
+    {
+     "slug": "jimmmy-wamala",
+     "name": "Jimmy. Wamala",
+     "role": "Konferencier"
+    },
+    {
+     "slug": "anton-persson-2",
+     "name": "Anton Persson",
+     "role": "Komiker"
+    },
+    {
+     "slug": "isaias-tuolde",
+     "name": "Isaias Tuolde",
+     "role": "Komiker"
+    },
+    {
+     "slug": "harald-grundtman",
+     "name": "Harald Grundtman",
+     "role": "Komiker"
+    },
+    {
+     "slug": "tomas-engstrom",
+     "name": "Tomas Engström",
+     "role": "Komiker"
+    },
+    {
+     "slug": "hampus-malmgren",
+     "name": "Hampus Malmgren",
+     "role": "Komiker"
+    },
+    {
+     "slug": "florian-tirnovan",
+     "name": "Florian Tirnovan",
+     "role": "Komiker"
+    }
+   ]
   },
   "bigben|2027-01-26|20:00|BIG BEN STAND UP RISING STARS!": {
    "club": "bigben",
@@ -6106,6 +6313,13 @@
    "date": "2027-03-28",
    "time": "20:00",
    "title": "BIG BEN STAND UP SÖNDAGS-BIKTEN!",
+   "performers": []
+  },
+  "bigben|2027-03-29|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
+   "club": "bigben",
+   "date": "2027-03-29",
+   "time": "20:00",
+   "title": "BIG BEN STAND UP MÅNDAGS-SKRATTET!",
    "performers": []
   },
   "bigben|2027-03-30|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
