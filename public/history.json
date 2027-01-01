@@ -1,6 +1,6 @@
 {
  "since": "2026-10-19",
- "updatedAt": "2026-12-31T17:06:45.308Z",
+ "updatedAt": "2027-01-01T16:32:15.265Z",
  "shows": {
   "bigben|2026-10-19|20:00|BIG BEN STAND UP MÅNDAGS-SKRATTET!": {
    "club": "bigben",
@@ -5323,7 +5323,7 @@
     },
     {
      "slug": "joakim-thorn",
-     "name": "Joakim Thörn",
+     "name": "Joakim Thörn!!!",
      "role": "Komiker"
     },
     {
@@ -5361,7 +5361,7 @@
     },
     {
      "slug": "joakim-thorn",
-     "name": "Joakim Thörn",
+     "name": "Joakim Thörn!!!",
      "role": "Komiker"
     },
     {
@@ -5394,7 +5394,7 @@
     },
     {
      "slug": "joakim-thorn",
-     "name": "Joakim Thörn",
+     "name": "Joakim Thörn!!!",
      "role": "Komiker"
     },
     {
@@ -6322,18 +6322,18 @@
    "title": "BIG BEN STAND UP MÅNDAGS-SKRATTET!",
    "performers": []
   },
-  "bigben|2027-03-30|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
+  "bigben|2027-03-30|20:00|BIG BEN STAND UP RISING STARS!": {
    "club": "bigben",
    "date": "2027-03-30",
    "time": "20:00",
-   "title": "BIG BEN STAND UP VARJE DAG 20.00!",
+   "title": "BIG BEN STAND UP RISING STARS!",
    "performers": []
   },
-  "bigben|2027-03-31|20:00|BIG BEN STAND UP VARJE DAG 20.00!": {
+  "bigben|2027-03-31|20:00|BIG BEN STAND UP ONSDAGS-PARTY!": {
    "club": "bigben",
    "date": "2027-03-31",
    "time": "20:00",
-   "title": "BIG BEN STAND UP VARJE DAG 20.00!",
+   "title": "BIG BEN STAND UP ONSDAGS-PARTY!",
    "performers": []
   }
  }
